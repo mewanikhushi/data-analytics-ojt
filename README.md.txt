@@ -39,3 +39,17 @@ Date: 21 December 2026
 
 ### Questions for tomorrow
 -
+Day 2 · Data types, data quality and cleaning
+Date: 22 December 2026
+What I did today
+ * [✅] Sorted columns into dimensions and measures
+ * [✅] Ran 9 checks on the raw data
+ * [✅] Logged the problems (kinds of problem I found by [type/column])
+ * [✅] Cleaned the file. Rows before: 40  after: _37_
+ * [✅] Final total: Rs _74461__
+In my own words
+ * Dimension and measure, the difference: Dimensions are labels/categories (like City or Category), and measures are numbers we calculate (like Quantity or Amount).
+ * Why I didn't guess the missing city: Guessing would corrupt the data and give wrong analysis.
+ * The problem that was hardest to find: Mixed date formats, text quantities like "3 pcs", and hidden blanks/duplicates.
+Questions for tomorrow
+-
