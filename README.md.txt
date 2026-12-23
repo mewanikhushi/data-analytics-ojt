@@ -53,3 +53,17 @@ In my own words
  * The problem that was hardest to find: Mixed date formats, text quantities like "3 pcs", and hidden blanks/duplicates.
 Questions for tomorrow
 -
+Day 3 · Tables, references, sort, filter and PivotTables
+Date: 23 December 2026
+What I did today
+ * [✅] Turned the report into a list. Rows: 92 Pieces: 288
+ * [✅] Made the table Sales with Amount and With GST
+ * [✅] Built a PivotTable. Grand Total: Rs 3,47,650
+ * [✅] Made a chart and answered the four questions
+In my own words
+ * What makes a sheet a proper list: One header row at the top, no blank rows or subtotals in between, and every row filled with complete data.
+ * The difference between B1 and B1: B1 changes when I drag the formula down, while $B$1 stays locked on the exact same cell (like the 12% GST rate in Settings).
+ * When I'd use a filter, and when a PivotTable: I use a filter to quickly view or hide specific rows in my table, and a PivotTable to summarize and compare totals across categories like Hub and Vehicle.
+ * The most interesting thing I found in the data: Royal Enfield Classic earned the most overall (₹1,52,600), and Himalayan 450 did really well in Manali (₹66,600) but had zero bookings in Jaipur.
+Questions for tomorrow
+ -
