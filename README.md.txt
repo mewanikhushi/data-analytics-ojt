@@ -67,3 +67,25 @@ In my own words
  * The most interesting thing I found in the data: Royal Enfield Classic earned the most overall (₹1,52,600), and Himalayan 450 did really well in Manali (₹66,600) but had zero bookings in Jaipur.
 Questions for tomorrow
  -
+Day 4 · KPI sheet and management summary
+Date: 24 December 2026
+What I did today
+ * ✅ KPI sheet: Sales Rs 7,46,000 Orders 96 Average order Rs 7,771 (exact: 7,770.83)
+ * ✅ Region table with target, achieved % and status. Check shows: Rs 7,46,000 (97% of Rs 7,70,000 target)
+ * ✅ Colour rules for the status, tested by changing a target
+ * ✅ One-page Summary with four numbers, a table and three sentences
+One KPI, defined properly
+ * Name: Average Order Value (AOV)
+ * Formula in words: Total Sales divided by Total Number of Orders
+ * Period: 1 October to 20 December 2026
+ * Target: Not given separately (depends on the total sales target of Rs 7,70,000)
+ * Who should look at it, and how often: Branch managers and the sales manager, every week or month
+In my own words
+ * The difference between COUNT and COUNTA: COUNT only counts cells that have numbers. COUNTA counts all cells that are not empty (numbers, text, dates, etc.).
+ * Why the average of averages is wrong: Because every region has a different number of orders. Adding the four region averages gives 30,241 (and dividing by 4 gives 7,560), which is wrong. The true overall average is Total Sales ÷ Total Orders = 7,46,000 ÷ 96 = Rs 7,771.
+ * My three sentences for the manager:
+   * We are at 97% of the target (Rs 7,46,000 out of Rs 7,70,000), and Pune and Beed are above theirs.
+   * Nashik is at 84%, and its sales already fell in November from Rs 74,050 to Rs 47,000.
+   * I suggest calling the Nashik branch this week to ask what happened and how we can help them recover.
+Questions for next session
+ -
