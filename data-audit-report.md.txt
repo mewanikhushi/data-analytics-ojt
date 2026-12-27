@@ -1,0 +1,33 @@
+# Data Audit Report: orders of the shop
+
+By: Khushi Mewani[cite: 23]
+Date: 27 December 2026
+File checked: orders_clean_day2.xlsx (shown as sales_performance_workbook.xlsx)[cite: 14, 15, 23]
+
+## In short
+Yes, we can mostly trust this workbook for reporting, as sales reconcile to ₹7,46,000 across 96 orders and 4 branches[cite: 15, 16, 17, 19, 20, 23]. The biggest limitation is missing pre-cleaning totals/row counts and text inconsistencies like `Book Shelf` and trailing spaces on `Desk Fan`[cite: 14, 23].
+
+## The data
+- One row is: One shop order/invoice record across Ahilyanagar, Beed, Nashik, and Pune[cite: 15, 16, 17, 19, 23]
+- Rows before cleaning: Not recorded in workbook | after cleaning: 96 orders[cite: 23]
+- Period: 1 October to 20 December 2026[cite: 19, 20, 23]
+- Total before: Not recorded in workbook | after: ₹7,46,000 sales (₹2,14,960 profit)[cite: 19, 20, 22, 23]
+
+## What was wrong
+
+| Problem | How many | Example (Order ID) | What I did | Who confirmed it |
+|---------|----------|--------------------|------------|------------------|
+| Product name mismatch (`Book Shelf` vs `Bookshelf`) | Not listed in sheet | INV-1001[cite: 15] | Standardized to `Bookshelf`[cite: 23] | Self-check (`About` log)[cite: 23] |
+| Extra space after `Desk Fan` | Not listed in sheet | INV-1004[cite: 15] | Removed trailing space[cite: 23] | Self-check (`About` log)[cite: 23] |
+| Unsold catalog item (`Shoe Rack` in `Products`) | 1 product[cite: 14] | N/A (no order row)[cite: 15, 16, 17] | Left in `Products` price list[cite: 14, 23] | Self-check |
+| Missing before-cleaning audit totals | 1 log gap | N/A | Documented in report as not recorded | Self-check |
+| Excluded operating costs (rent, salaries, transport) | 3 cost types[cite: 23] | N/A | Noted profit is gross profit only[cite: 23] | Self-check (`About` log)[cite: 23] |
+
+## Still open
+- Pre-cleaning row count and pre-cleaning total sales/profit are not saved in the file[cite: 14, 15, 23].
+- Rent, salaries, and transport are excluded (only gross profit is tracked)[cite: 23].
+- `Shoe Rack` exists in `Products` without matching orders in `Data`[cite: 14, 15, 16, 17].
+
+## How to prevent it next time
+- Lock product names with Data Validation dropdowns so spelling and spacing stay consistent.
+- Save a snapshot of pre-cleaning row counts and totals (and refresh via `Data > Refresh All` after appending new rows)[cite: 23].

@@ -89,3 +89,27 @@ In my own words
    * I suggest calling the Nashik branch this week to ask what happened and how we can help them recover.
 Questions for next session
  -
+## Day 5 · Lookups, profit and both projects
+Date: 26 December 2026
+
+### What I did today
+- [✅] Two datasets combined with XLOOKUP / VLOOKUP (used `INDEX/MATCH` in Excel 2016 as the `XLOOKUP` workaround)
+- [✅] #N/A before the fix: Not recorded after: 0 (on visible rows)
+- [✅] Gross profit: Rs 2,14,960 Margin: 29 %
+- [✅] Search sheet with 3 drop-down lists
+- [✅] Project 2: sales_performance_workbook.xlsx
+- [✅] Project 1: data-audit-report.md
+- [✅] Both presented
+
+### In my own words
+- What a key is: A shared value (like Product name or Invoice ID) used to match rows between two tables.
+- The two reasons why my lookup failed: Excel 2016 did not support `XLOOKUP` (`#NAME?`), and text mismatches like `Book Shelf` vs `Bookshelf` plus extra spaces on `Desk Fan`.
+- My suggestion to the shop owner: Use dropdown lists for product names to stop typos, keep pre-cleaning totals, and track rent, salaries, and transport to see net profit.
+
+### Week 1 in three lines
+- I'm proud of: Finishing `sales_performance_workbook.xlsx` with the `Pivot` sheet and chart, plus `data-audit-report.md`.
+- Still unclear: Adding the 3 drop-down lists on the `Search` sheet and making `XLOOKUP` work natively in Excel 2016.
+- Next week I want to: Learn clean Data Validation dropdowns and automated refresh workflows for new orders.
+
+### Questions for next session
+- 
