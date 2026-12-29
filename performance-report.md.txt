@@ -1,0 +1,35 @@
+# Project 3 · Performance Variation Analysis (draft)
+
+By: Khushi Mewani
+Date: 28 December 2026
+Data: deliveries_day6.xlsx, 20 deliveries and 20 ratings per branch, December 2026[cite: 19, 20]
+
+## Question
+What delivery time can the shop promise in each branch?
+
+## Results
+
+| Hours | Ahilyanagar | Beed | Nashik | Pune |
+|-------|-------------|------|--------|------|
+| Mean | 18 | 30 | 30 | 30 |
+| Median | 18 | 23 | 30 | 30 |
+| Shortest to longest | 12 to 23 | 16 to 81 | 11 to 50 | 26 to 34 |
+| 9 of 10 arrive within | 21.1 | 61.4 | 45.3 | 33.1 |
+
+## What I found (three sentences)
+Ahilyanagar is the fastest and most consistent branch (12 to 23 hours, P90 21.1), while Pune stays close to 30 hours (26 to 34 hours, P90 33.1)[cite: 19]. Beed and Nashik both average 30 hours, but extreme delays push their P90 up to 61.4 and 45.3 hours[cite: 19]. A single 30-hour promise works for Pune, is too slow for Ahilyanagar, and misses many deliveries in Beed and Nashik[cite: 19].
+
+## What I suggest
+Set branch-specific delivery promises instead of one 30-hour promise, and investigate the late delays in Beed (up to 81 hours) and Nashik (up to 50 hours)[cite: 19].
+
+## Ratings: the surprise
+In the ratings `Stats` sheet, Ahilyanagar has the highest mean (4.3) and Beed has the highest median/mode (4.5 and 5), even though Beed had deliveries up to 81 hours[cite: 19, 21]. In the `Groups` sheet, using `0 to 12` hour buckets puts all 20 ratings into `0 to 12` (20 each) and shows 0 elsewhere, so the buckets should be 1–5 stars[cite: 20, 22].
+
+## What I can't say from this data
+- Why ratings stay high (up to 5 stars) in branches with long delivery times, or what caused the delays in Beed and Nashik[cite: 19, 20, 21].
+- How future orders and ratings will behave beyond 20 records per branch in December 2026[cite: 19, 20].
+
+## Words I used
+- Mean: The arithmetic average of the 20 values in a branch[cite: 19, 21].
+- Median: The middle value when the 20 values are ordered from lowest to highest[cite: 19, 21].
+- Percentile: The cutoff value below which a given percentage of values fall (such as P25, P75, and P90)[cite: 21].

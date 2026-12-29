@@ -113,3 +113,24 @@ Date: 26 December 2026
 
 ### Questions for next session
 - 
+## Day 6 · Mean, median, mode and percentiles
+Date: 28 December 2026
+
+### Stand-up
+- Yesterday: Finished the Day 5 sales performance workbook (`sales_performance_workbook.xlsx`) with the PivotTable, PivotChart, and `data-audit-report.md`.
+- Today: Analyzed `deliveries_day6.xlsx` using mean, median, mode, and percentiles (P25, P75, P90), built the `Stats`, `Groups`, and `Promise` sheets for both hours and ratings, and drafted Project 3 (`performance-report.md`).
+- Blockers: On the Ratings `Groups` sheet, using the old `0 to 12` hour buckets grouped all 20 ratings into one bar, so I know to use `1–5` star buckets for any future revision.
+
+### What I did today
+- [✅] performance_day6.xlsx with Stats, Groups and Promise
+- [✅] Chart: same average, different deliveries
+- [✅] Ratings analysed on my own (Mean: Ahilyanagar `4.3`, Beed `3.35`, Nashik `3.15`, Pune `3.25`; Median: `4`, `4.5`, `3`, `3`; Mode: `5`, `5`, `3`, `3`; P90: `5`, `5`, `5`, `4`)
+- [✅] Draft of performance-report.md
+
+### In my own words
+- When I'd use the median instead of the mean: When there are a few extreme high or low numbers (outliers), like Beed's 81-hour delivery, because they pull the mean up while the median still shows the true middle.
+- What P90 means, explained to my family: It means 9 out of 10 deliveries arrive within that time—only 1 out of 10 takes longer.
+- An average I've heard that probably misleads: "Average delivery time is 30 hours" across branches, because it hides that Ahilyanagar is much faster (12–23 hrs) while Beed can take up to 81 hours.
+
+### Questions for the next session
+- 
