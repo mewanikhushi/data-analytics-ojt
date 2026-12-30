@@ -33,3 +33,29 @@ In the ratings `Stats` sheet, Ahilyanagar has the highest mean (4.3) and Beed ha
 - Mean: The arithmetic average of the 20 values in a branch[cite: 19, 21].
 - Median: The middle value when the 20 values are ordered from lowest to highest[cite: 19, 21].
 - Percentile: The cutoff value below which a given percentage of values fall (such as P25, P75, and P90)[cite: 21].
+## Spread and unusual values (Day 7)
+
+| Hours | Ahilyanagar | Beed | Nashik | Pune |
+|-------|-------------|------|--------|------|
+| Mean | [from Spread] | [from Spread] | [from Spread] | [from Spread] |
+| Standard deviation | [from Spread] | [from Spread] | [from Spread] | [from Spread] |
+| Outside the fences | 1 | 3 | 0 | 0 |
+
+Rule I used, and why: Rule 2 (IQR fences: P25 − 1.5×IQR and P75 + 1.5×IQR)[cite: 4, 5]. Big spikes stretch the mean and standard deviation in Rule 1, so Rule 2 is better at catching unusual values (like all 3 late deliveries in Beed and 1 in Ahilyanagar)[cite: 5].
+
+## The unusual deliveries
+
+| Order | Branch | Hours | Kind (mistake, special, problem) | Reason | What I did |
+|-------|--------|-------|----------------------------------|--------|------------|
+| [from Details] | Beed | [from Hours] | problem | Late delivery flagged by IQR fence[cite: 5, 6] | Flagged for review; check with branch |
+| [from Details] | Beed | [from Hours] | problem | Late delivery flagged by IQR fence[cite: 5, 6] | Flagged for review; check with branch |
+| [from Details] | Beed | [from Hours] | problem | Late delivery flagged by IQR fence[cite: 5, 6] | Flagged for review; check with branch |
+| [from Details] | Ahilyanagar | [from Hours] | problem / special | Unusual delivery flagged by IQR fence[cite: 5] | Flagged for review; verify order notes |
+
+## What I tell the owner now (three sentences)
+Most deliveries run normally, and made-to-order items take much longer on average than ready stock[cite: 7]. Rule 2 (IQR) catches more unusual deliveries than the 2-SD rule because extreme values do not pull the fences as much[cite: 1, 4, 5]. We should check the flagged Beed and Ahilyanagar orders first, and note that Nashik's higher made-to-order hours (around 45–50) were not flagged as outliers by the fence rules[cite: 5, 7].
+
+## November sales
+- A normal day brings about: ~12,056 (27 normal days in the `Sales` summary)[cite: 9]
+- Unusual days and why: 3 outlier days averaged ~53,167, pulled up by big spikes/events (such as festival/typo/closure days in the sales log)[cite: 9]
+- What I corrected (old value, new value, source): [verify exact Nov 17 typo / old vs. new value from your Sales sheet before committing]

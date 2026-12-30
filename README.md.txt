@@ -134,3 +134,25 @@ Date: 28 December 2026
 
 ### Questions for the next session
 - 
+## Day 7 · Spread and outliers
+Date: 2026-12-29
+
+### Stand-up
+- Yesterday: Finished Project 3 variance/spread setup and started the performance report.
+- Today: Compared Rule 1 (2 SD) and Rule 2 (IQR) outlier fences, highlighted outliers with conditional formatting, checked the `Types` breakdown, and continued `performance-report.md`.
+- Blockers: `Sales` does not have a `Ready stock` / `Made to order` column, and copying `COUNTIF` into `Outliers!B4` kept landing in `C4` until cleared/re-entered cleanly.
+
+### What I did today
+- ✅ SD of Pune by hand and with STDEV.S: [copy Pune SD from Spread] hours
+- ✅ Two rules for outliers, compared
+- ✅ Four unusual deliveries explained
+- ✅ November sales checked on my own, days outside: 1 before, 3 after
+- ✅ performance-report.md continued
+
+### In my own words
+- What a standard deviation says: How far values usually sit from the average—a small number means steady results, and a big number means wide swings.
+- Why rule 1 missed the 60 hours in Beed: Extreme values stretch the mean and standard deviation, making the ±2 SD fences too wide to flag every unusual delivery.
+- When I would delete a value: Only if it is a confirmed duplicate, test/blank row, or proven data-entry mistake that cannot be verified from the source—never just because it looks high or low.
+
+### Questions for the next session
+- 
