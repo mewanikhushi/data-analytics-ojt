@@ -59,3 +59,29 @@ Most deliveries run normally, and made-to-order items take much longer on averag
 - A normal day brings about: ~12,056 (27 normal days in the `Sales` summary)[cite: 9]
 - Unusual days and why: 3 outlier days averaged ~53,167, pulled up by big spikes/events (such as festival/typo/closure days in the sales log)[cite: 9]
 - What I corrected (old value, new value, source): [verify exact Nov 17 typo / old vs. new value from your Sales sheet before committing]
+## Links between two numbers (Day 8)
+
+| Link | r | In words |
+|------|---|----------|
+| Km and hours, all 80 | 0.35 | Weak positive link (longer distance tends to take a bit more time, but not strongly) |
+| Km and hours, Ahilyanagar | 0.03 | Almost no link (distance barely affects delivery time) |
+| Km and hours, Beed | 0.14 | Very weak positive link |
+| Km and hours, Nashik | 0.08 | Almost no link |
+| Km and hours, Pune | 0.34 | Weak positive link[cite: 10] |
+
+Distance explains about 12 % of delivery time (R²).[cite: 10]
+The third thing behind it: Branch location and order type (for example, Ahilyanagar averages 6.7 km and 18 hours while Nashik averages 28.75 km and 30 hours, plus made-to-order items wait for fabric or a carpenter).[cite: 6, 7, 10]
+
+## The shop in November
+
+| Link | All 30 days | Normal days |
+|------|-------------|-------------|
+| Visitors and sales | 0.99 | 0.97 |
+| Leaflets and sales | 0.20 | 0.52[cite: 10] |
+
+- Weekend with leaflets: 15,316.67   Weekend without: 13,900   Weekday: 10,738.89[cite: 10]
+- Do visitors bring sales? Yes. There is a very strong positive link in both all 30 days (r = 0.99) and normal days (r = 0.97), meaning more visitors almost always leads to higher sales.[cite: 10]
+- Do the leaflets work? What test would prove it? We cannot be sure yet. Leaflets were mostly handed out on weekends, which already have higher sales than weekdays (13,900 without leaflets vs. 10,738.89 on weekdays). To prove it, hand out leaflets on random weekdays (or on half the weekends) and compare the sales with similar days that did not get leaflets.[cite: 10]
+
+## What I tell the owner (three sentences)
+Distance explains only about 12% of delivery time, so delivery delays depend more on the branch and whether an order is made to order than on kilometres alone.[cite: 6, 7, 10] In the shop, visitors strongly drive sales (r = 0.97 on normal days), so getting more people through the door is the clearest way to grow revenue.[cite: 10] Leaflets look helpful at first, but because they were mostly handed out on busy weekends, we should test them on normal weekdays before spending more money on them.[cite: 10]

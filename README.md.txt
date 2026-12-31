@@ -156,3 +156,25 @@ Date: 2026-12-29
 
 ### Questions for the next session
 - 
+## Day 8 · Correlation and causation
+Date: 2026-12-30
+
+### Stand-up
+- Yesterday: Finished Day 7 spread and outlier detection (Rule 1 vs Rule 2 IQR fences), conditional formatting, `Types` breakdown, and updated `performance-report.md` and `README.md`.
+- Today: Checked correlation (`r` and `R²`) for km vs. hours across all 80 deliveries and each branch, built the `Normal` sheet for the shop, compared visitors/leaflets vs. sales and weekend averages, and continued `performance-report.md`.
+- Blockers: None.
+
+### What I did today
+- ✅ Scatter chart of km and hours, my guess r = ___, real r = 0.35
+- ✅ r for each branch, and the third thing found
+- ✅ Shop: visitors 0.97 , leaflets 0.52 (normal days)
+- ✅ Weekend averages compared
+- ✅ performance-report.md continued
+
+### In my own words
+- What r says: How strongly two numbers move together, from -1 (opposite) to 0 (no link) to +1 (move up together).
+- Why a link isn’t always a cause: A third hidden factor can drive both numbers at the same time—like weekends bringing both leaflets and higher sales, or branch/order type affecting both distance and delivery hours.
+- A test I would run for the leaflets: Hand out leaflets on random weekdays (or half the weekends) and compare sales with similar days that did not get leaflets.
+
+### Questions for the next session
+- No
